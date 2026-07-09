@@ -1,0 +1,6 @@
+# Lesson 11 | Structure | 2026-07-09 11:08:16
+
+.
+├── index.html
+├── README.md
+└── styles.css

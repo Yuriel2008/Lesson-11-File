@@ -1,0 +1,46 @@
+# codebase | 3 files | 2026-07-09 11:08:16
+
+// README.md
+# Lesson-11-File
+# Lesson-11-File
+
+// index.html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lesson 11</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="parent">
+        <div class="child one">child 1</div>
+        <div class="child two">child 2</div>
+        <div class="child three">child 3</div>
+        <div class="child four">child 4</div>
+    </div>
+</body>
+</html>
+
+// styles.css
+.parent {
+    border: 3px solid black;
+}
+.child{
+    height: 100px;
+    width: 100px;
+}
+.one{
+    background-color: red;
+}
+.two{
+    background-color: green;
+}
+.three{
+    background-color: blue;
+}
+.four{
+    background-color: yellow;
+}
+
